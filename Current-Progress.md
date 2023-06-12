@@ -1,0 +1,1 @@
+I am currently implementing a better approach to event listening for the Spotify API. As of now, the app is using a timer instead of listeners, which SEVERLY diminishes performance.
