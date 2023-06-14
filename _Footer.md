@@ -1,0 +1,1 @@
+Please keep in mind that this app is still in Spotify's development mode. As such, API calls are rate limited. If you wish to authenticate with the app, you may contact me or wait until Spotify extends the request quota.
